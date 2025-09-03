@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="icon" href="/xy2.ico" />
+        <title>大话西游II</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+            }
+            body {
+                overflow: hidden;
+                width: 100vw;
+                height: 100vh;
+            }
+        </style>
+        <meta name="description" content="" />
+        <link rel="apple-touch-icon" href="/xy2.ico" sizes="180x180" />
+        <meta name="theme-color" content="#242424" />
+    </head>
+    <body class="font-sans bg-black dark:text-white dark:bg-black">
+        <div id="app" class="fixed z-2 h-100vh w-100vw pointer-events-none"></div>
+        <canvas id="canvas" ref="canvas" class="fixed z-0 h-100vh w-100vw" />
+        <script type="module" src="/src/main.ts"></script>
+    </body>
+</html>

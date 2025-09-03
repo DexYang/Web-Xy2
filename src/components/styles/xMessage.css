@@ -1,0 +1,9 @@
+.x-message {
+    border-image: var(--x-message-bg-url);
+    border-image-slice: 20 fill;
+    border-image-width: 20px;
+    min-height: 60px;
+    background-color: transparent;
+    text-align: center;
+    pointer-events: none;
+}
